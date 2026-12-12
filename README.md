@@ -18,8 +18,7 @@ Misrouted tickets create SLA breaches, ping-pong escalations between support tie
 
 This architecture separates **reasoning (LLM)** from **enterprise system actions (MCP Server)** using standardized tool schemas and deterministic validation gates.
 
-```
-mermaid
+```mermaid
 flowchart LR
     U[User Request / Unstructured Ticket] --> G[Input Sanitization & PII Masking]
     G --> A[Agent Orchestrator]
@@ -30,8 +29,8 @@ flowchart LR
     T3 --> V{Confidence >= 0.80 & Schema Valid?}
     V -- Yes --> ITSM[(ITSM Queue / API)]
     V -- No --> H[Structured Human Handoff]
-
-Key Architectural Decisions
+```
+### Key Architectural Decisions
 Model Context Protocol (MCP) over hardcoded API wrappers: Decouples the agent's reasoning layer from ITSM backend endpoints, making the toolset reusable across different orchestrators (Copilot Studio, Python agents, or internal CLI tools).
 
 Strict JSON Schema Validation: The agent cannot submit a ticket unless all catalog-specific required attributes (e.g., urgency, affected_service, ci_id) pass deterministic validation.
