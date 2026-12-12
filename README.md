@@ -1,7 +1,5 @@
 # itsm-ticket-triage-mcp-agent
 Automated ITSM ticket triage, catalog normalization, and structured escalation using Model Context Protocol (MCP) and deterministic guardrails.
-# Automated ITSM Ticket Triage & Catalog Normalization via MCP
-
 > **Headline Result:** Reduced simulated L1 ticket triage time from **~4 minutes to <12 seconds** while improving catalog routing precision from **64% (keyword baseline) to 91% (MCP agent + schema validation)** across 200 synthetic enterprise IT tickets.
 
 ---
