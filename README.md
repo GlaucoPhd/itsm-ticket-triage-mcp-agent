@@ -18,7 +18,8 @@ Misrouted tickets create SLA breaches, ping-pong escalations between support tie
 
 This architecture separates **reasoning (LLM)** from **enterprise system actions (MCP Server)** using standardized tool schemas and deterministic validation gates.
 
-```mermaid
+```
+mermaid
 flowchart LR
     U[User Request / Unstructured Ticket] --> G[Input Sanitization & PII Masking]
     G --> A[Agent Orchestrator]
